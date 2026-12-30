@@ -1,0 +1,182 @@
+[
+  {
+    "id": "account-password",
+    "category": "ACCOUNT",
+    "title": "Reset your password",
+    "text": "On the sign-in page, choose Forgot password and enter your email. We send a reset link that works for 30 minutes. If the email does not arrive, check your spam folder and ask for a new link. Support agents never ask for your password."
+  },
+  {
+    "id": "account-takeover",
+    "category": "ACCOUNT",
+    "title": "Someone else used your account",
+    "text": "If you see a sign-in you did not make, change your password, then open Settings > Security and choose Sign out of all devices. Report it from Help > Report a security issue. The security team reviews every report within 1 hour. Never share verification codes with anyone."
+  },
+  {
+    "id": "account-email",
+    "category": "ACCOUNT",
+    "title": "Change your email address",
+    "text": "Open Settings > Account > Email and enter the new address. We send a confirmation link to the new address that works for 24 hours, and a notice to the old one. If you got that notice and did not ask for the change, use the This wasn't me link in it. The security team then locks the change and contacts you."
+  },
+  {
+    "id": "account-two-step",
+    "category": "ACCOUNT",
+    "title": "Turn on two-step verification",
+    "text": "Open Settings > Security > Two-step verification and scan the code with an authenticator app. Fernbase then asks for a 6-digit code at each sign-in. Save the 10 backup codes shown at the end; each one works once. Text message codes are not supported."
+  },
+  {
+    "id": "account-lost-device",
+    "category": "ACCOUNT",
+    "title": "Lost your authenticator device",
+    "text": "Sign in with one of your backup codes, then set up a new device in Settings > Security. If you have no backup codes, start account recovery at fernbase.example/recover. A support agent checks your identity, which can take up to 3 business days. Agents never ask you to send a verification code."
+  },
+  {
+    "id": "account-profile",
+    "category": "ACCOUNT",
+    "title": "Edit your name and photo",
+    "text": "Open Settings > Profile to change your display name or photo. A new name shows to your team right away. Photos must be JPG or PNG and no larger than 5 MB. Your display name can be changed 3 times in 30 days."
+  },
+  {
+    "id": "account-delete",
+    "category": "ACCOUNT",
+    "title": "Delete your account",
+    "text": "Open Settings > Account > Delete account. The account is closed at once, and its data is erased after a 14-day waiting period. Sign in again during those 14 days to cancel the deletion. Workspace owners must transfer ownership before they can delete their account."
+  },
+  {
+    "id": "account-language",
+    "category": "ACCOUNT",
+    "title": "Language and time zone",
+    "text": "Open Settings > Preferences to choose your language and time zone. Fernbase is available in 12 languages. The choice changes only your own account, not your team's. Dates in emails follow the time zone you set."
+  },
+  {
+    "id": "billing-invoices",
+    "category": "BILLING",
+    "title": "Find your invoices",
+    "text": "Open Billing > Invoices to see every invoice and download it as a PDF. A copy is emailed to the billing contact on the 1st of each month. Only workspace owners and billing admins can open the Billing page."
+  },
+  {
+    "id": "billing-cancel",
+    "category": "BILLING",
+    "title": "Cancel your plan",
+    "text": "Open Billing > Plan and choose Cancel plan. The plan stays active until the end of the period you already paid for, then the workspace moves to the Free plan. Files above the Free limit are kept for 90 days so you can download them."
+  },
+  {
+    "id": "billing-unknown-charge",
+    "category": "BILLING",
+    "title": "A charge you do not recognise",
+    "text": "First check Billing > Invoices in every workspace you own, because each workspace is charged separately. If the charge is still unknown, use Billing > Report a charge. The billing team answers within 1 business day. Never send a full card number; the last 4 digits are enough."
+  },
+  {
+    "id": "billing-plans",
+    "category": "BILLING",
+    "title": "Plans and prices",
+    "text": "Free: up to 3 members and 2 GB of storage. Team: $8 per member each month with 100 GB. Business: $15 per member each month with 1 TB and single sign-on. Your current plan is shown in Billing > Plan."
+  },
+  {
+    "id": "billing-failed-payment",
+    "category": "BILLING",
+    "title": "A payment did not go through",
+    "text": "When a payment fails, Fernbase tries the card again after 3 days and after 7 days. Update the card in Billing > Payment method to pay at once. After 14 days without payment the workspace becomes read-only for every member until the invoice is paid."
+  },
+  {
+    "id": "billing-tax",
+    "category": "BILLING",
+    "title": "Company and tax details on invoices",
+    "text": "Open Billing > Company details to add your company name, address and tax number. The details appear on new invoices only. An invoice that was already issued can be reissued only by a billing agent; ask for it from Billing > Invoices > Request a change."
+  },
+  {
+    "id": "billing-refunds",
+    "category": "BILLING",
+    "title": "Refunds",
+    "text": "Yearly plans can be refunded within 14 days of the charge. Monthly plans are not refunded, but you can cancel at any time. Send a request from Billing > Invoices > Request refund. The billing team reviews each request within 5 business days, and approval is not guaranteed."
+  },
+  {
+    "id": "billing-renewal",
+    "category": "BILLING",
+    "title": "When your plan renews",
+    "text": "Billing > Plan shows your next renewal date. For yearly plans we email a reminder 7 days before the renewal. You can switch between monthly and yearly billing there; the switch starts at the next renewal."
+  },
+  {
+    "id": "tech-slow",
+    "category": "TECH",
+    "title": "Fernbase feels slow",
+    "text": "Check status.fernbase.example for known problems first. Then reload the page with a hard refresh and turn off browser extensions. If pages still take more than 10 seconds, report it from Help > Report a problem with your browser name and version."
+  },
+  {
+    "id": "tech-outage",
+    "category": "TECH",
+    "title": "Your whole team cannot open Fernbase",
+    "text": "Look at status.fernbase.example; during an incident we post an update every 30 minutes. If nothing is listed there, report it from Help > Report an outage and include your workspace name. Outage reports go straight to the on-call engineer."
+  },
+  {
+    "id": "tech-upload",
+    "category": "TECH",
+    "title": "Uploading files",
+    "text": "One file can be up to 2 GB on paid plans and 250 MB on the Free plan. Files ending in .exe or .bat are blocked. An upload that was interrupted can be resumed for 24 hours from the Uploads panel."
+  },
+  {
+    "id": "tech-browsers",
+    "category": "TECH",
+    "title": "Supported browsers",
+    "text": "Fernbase works in the latest 2 versions of Chrome, Firefox, Safari and Edge. Internet Explorer is not supported. If a page looks broken, update the browser, then clear its cache for fernbase.example."
+  },
+  {
+    "id": "tech-export",
+    "category": "TECH",
+    "title": "Export your workspace",
+    "text": "Open Workspace > Export and choose what to include. We email a download link to a ZIP file when it is ready; a large workspace can take up to 2 hours. The link stops working after 7 days. Only workspace owners can start an export."
+  },
+  {
+    "id": "tech-notifications",
+    "category": "TECH",
+    "title": "Notifications are missing",
+    "text": "Open Settings > Notifications and check that the channel is turned on. Do Not Disturb hours silence every alert, so check those too. On a phone, notifications must also be allowed for Fernbase in the system settings."
+  },
+  {
+    "id": "tech-sync",
+    "category": "TECH",
+    "title": "Changes are not syncing",
+    "text": "Fernbase syncs every 30 seconds while you are online. Changes made offline are kept on the device for up to 7 days and sent when you reconnect. If two people edited the same note offline, the second version is saved as a copy with (conflict) in its name."
+  },
+  {
+    "id": "tech-mobile",
+    "category": "TECH",
+    "title": "The mobile app closes or crashes",
+    "text": "The app needs iOS 16 or Android 11, or newer. Install the latest version from the app store first. If it still crashes, remove the app and install it again; nothing is lost, because your notes are stored in the cloud."
+  },
+  {
+    "id": "other-sales-demo",
+    "category": "OTHER",
+    "title": "Book a product demo",
+    "text": "Teams of 10 or more people can book a live demo at fernbase.example/demo. A demo is a 30-minute video call with a product specialist. Smaller teams can watch the recorded tour on the same page."
+  },
+  {
+    "id": "other-feedback",
+    "category": "OTHER",
+    "title": "Suggest a feature",
+    "text": "Send ideas from Help > Send feedback. You can see and vote on planned features at fernbase.example/roadmap. The product team reads every idea but does not promise delivery dates."
+  },
+  {
+    "id": "other-partners",
+    "category": "OTHER",
+    "title": "Partner program",
+    "text": "Resellers and integration builders can apply at fernbase.example/partners. The partner team answers each application within 10 business days. Approved resellers receive 20% of the revenue from the customers they bring."
+  },
+  {
+    "id": "other-training",
+    "category": "OTHER",
+    "title": "Learn Fernbase",
+    "text": "The free starter course at fernbase.example/learn takes about 20 minutes. A live webinar with questions runs every Wednesday. Step-by-step guides for each feature are in the help center under Guides."
+  },
+  {
+    "id": "other-data-privacy",
+    "category": "OTHER",
+    "title": "Where your data is stored",
+    "text": "The workspace owner chooses the EU or the US region when the workspace is created, and the region cannot be changed later. Data is encrypted in transit and at rest. To get a copy of your personal data, use the form at fernbase.example/privacy; we answer within 30 days."
+  },
+  {
+    "id": "other-education",
+    "category": "OTHER",
+    "title": "Discount for schools and non-profits",
+    "text": "Verified schools and non-profits get 50% off the Team plan. Apply at fernbase.example/education with an email address from your organisation. Applications are reviewed within 5 business days."
+  }
+]
