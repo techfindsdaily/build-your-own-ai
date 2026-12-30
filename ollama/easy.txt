@@ -1,0 +1,7 @@
+Help center passages:
+[other-partners] Partner program: Resellers and integration builders can apply at fernbase.example/partners. The partner team answers each application within 10 business days. Approved resellers receive 20% of the revenue from the customers they bring.
+[tech-sync] Changes are not syncing: Fernbase syncs every 30 seconds while you are online. Changes made offline are kept on the device for up to 7 days and sent when you reconnect. If two people edited the same note offline, the second version is saved as a copy with (conflict) in its name.
+[account-profile] Edit your name and photo: Open Settings > Profile to change your display name or photo. A new name shows to your team right away. Photos must be JPG or PNG and no larger than 5 MB. Your display name can be changed 3 times in 30 days.
+
+Customer message:
+How often does Fernbase sync?

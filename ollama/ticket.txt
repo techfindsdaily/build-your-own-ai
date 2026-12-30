@@ -1,0 +1,7 @@
+Help center passages:
+[tech-sync] Changes are not syncing: Fernbase syncs every 30 seconds while you are online. Changes made offline are kept on the device for up to 7 days and sent when you reconnect. If two people edited the same note offline, the second version is saved as a copy with (conflict) in its name.
+[billing-refunds] Refunds: Yearly plans can be refunded within 14 days of the charge. Monthly plans are not refunded, but you can cancel at any time. Send a request from Billing > Invoices > Request refund. The billing team reviews each request within 5 business days, and approval is not guaranteed.
+[billing-unknown-charge] A charge you do not recognise: First check Billing > Invoices in every workspace you own, because each workspace is charged separately. If the charge is still unknown, use Billing > Report a charge. The billing team answers within 1 business day. Never send a full card number; the last 4 digits are enough.
+
+Customer message:
+I paid for a month by mistake, can you return it?
