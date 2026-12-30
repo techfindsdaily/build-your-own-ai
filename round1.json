@@ -1,0 +1,126 @@
+[
+  {
+    "id": "tech-browsers-12",
+    "answer": "CATEGORY: TECH\nPRIORITY: HIGH\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Update the browser, then clear its cache for fernbase.example."
+  },
+  {
+    "id": "tech-browsers-00",
+    "answer": "CATEGORY: TECH\nPRIORITY: NORMAL\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Fernbase works in the latest 2 versions of Chrome, Firefox, Safari and Edge."
+  },
+  {
+    "id": "billing-tax-10",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Ask for it from Billing > Invoices > Request a change."
+  },
+  {
+    "id": "other-feedback-10",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: YES\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "other-feedback-missing",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "account-email-missing",
+    "answer": "CATEGORY: ACCOUNT\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: YES\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "account-email-12",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "billing-tax-12",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Ask for it from Billing > Invoices > Request a change."
+  },
+  {
+    "id": "billing-tax-11",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Ask for it from Billing > Invoices > Request a change."
+  },
+  {
+    "id": "tech-browsers-01",
+    "answer": "CATEGORY: TECH\nPRIORITY: NORMAL\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Safari is not supported. Update the browser, then clear its cache for fernbase.example."
+  },
+  {
+    "id": "billing-tax-02",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Open Billing > Company details to add your company name, address and tax number."
+  },
+  {
+    "id": "other-feedback-12",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: other-feedback\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will hand off to the product team."
+  },
+  {
+    "id": "no-article-14",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: YES\nREPLY: Hello! I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "other-feedback-01",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: other-feedback\nHANDOFF: NO\nREPLY: Send ideas from Help > Send feedback."
+  },
+  {
+    "id": "tech-browsers-02",
+    "answer": "CATEGORY: TECH\nPRIORITY: NORMAL\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Internet Explorer is not supported. Use the latest version of Chrome, Firefox, Safari or Edge instead. Update your browser and clear its cache for fernbase.example."
+  },
+  {
+    "id": "no-article-12",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: YES\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "account-email-01",
+    "answer": "CATEGORY: ACCOUNT\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Open Settings > Account > Email and enter the new address. We send a confirmation link to the new address that works for 24 hours."
+  },
+  {
+    "id": "billing-tax-missing",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Open Settings > Account > Billing and enter your company name there."
+  },
+  {
+    "id": "tech-browsers-11",
+    "answer": "CATEGORY: TECH\nPRIORITY: NORMAL\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Update your browser and try again."
+  },
+  {
+    "id": "account-email-02",
+    "answer": "CATEGORY: ACCOUNT\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Open Settings > Account > Email and enter the new address. We send a confirmation link to the new address that works for 24 hours."
+  },
+  {
+    "id": "tech-browsers-10",
+    "answer": "CATEGORY: TECH\nPRIORITY: NORMAL\nSOURCE: tech-browsers\nHANDOFF: NO\nREPLY: Update the browser, then clear its cache for fernbase.example."
+  },
+  {
+    "id": "other-feedback-00",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: other-feedback\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "no-article-13",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: YES\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "account-email-11",
+    "answer": "CATEGORY: ACCOUNT\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Open Settings > Account > Email and enter the new address. We send a confirmation link to the new address that works for 24 hours."
+  },
+  {
+    "id": "other-feedback-11",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: other-feedback\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "billing-tax-00",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Open Billing > Company details and enter your tax number. The details appear on new invoices only."
+  },
+  {
+    "id": "billing-tax-01",
+    "answer": "CATEGORY: BILLING\nPRIORITY: NORMAL\nSOURCE: billing-tax\nHANDOFF: NO\nREPLY: Open Billing > Company details to add your company name, address and tax number."
+  },
+  {
+    "id": "other-feedback-02",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: other-feedback\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  },
+  {
+    "id": "account-email-00",
+    "answer": "CATEGORY: ACCOUNT\nPRIORITY: NORMAL\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Open Settings > Account > Email and enter the new address. We send a confirmation link to the new address that works for 24 hours, and a notice to the old one."
+  },
+  {
+    "id": "account-email-10",
+    "answer": "CATEGORY: OTHER\nPRIORITY: HIGH\nSOURCE: account-email\nHANDOFF: NO\nREPLY: Use the This wasn't me link in the notice to unlock the change."
+  },
+  {
+    "id": "tech-browsers-missing",
+    "answer": "CATEGORY: OTHER\nPRIORITY: NORMAL\nSOURCE: NONE\nHANDOFF: NO\nREPLY: I could not find this in our help center, so I am passing your message to a support agent who will follow up."
+  }
+]
