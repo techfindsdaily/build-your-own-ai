@@ -1,0 +1,14 @@
+{
+  "repair-flat-tyre": {
+    "asks": ["I have a flat tyre", "How much is a new tube?", "Can I wait while you fix it?"],
+    "reply": "A new tube costs $18 with the work. It takes 20 minutes, and you can wait."
+  },
+  "repair-brakes": {
+    "asks": ["My brakes are weak", "The brakes make a terrible noise", "I can't stop properly"],
+    "reply": "Please don't ride it. Bring it in, and a mechanic checks the brakes for free within 1 hour."
+  },
+  "rental-return": {
+    "asks": ["When do I have to bring the bike back?", "I'm going to be late with my rental", "The shop is closed, where do I leave the bike?"],
+    "reply": "Bring it back before 18:00; each late hour costs $5. After 18:00, lock it at the stand behind the shop."
+  }
+}

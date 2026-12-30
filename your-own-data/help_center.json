@@ -1,0 +1,20 @@
+[
+  {
+    "id": "repair-flat-tyre",
+    "category": "REPAIR",
+    "title": "A flat tyre",
+    "text": "A new tube costs $18, with the work. It takes 20 minutes, and you can wait in the shop. You don't need an appointment."
+  },
+  {
+    "id": "repair-brakes",
+    "category": "REPAIR",
+    "title": "Weak or noisy brakes",
+    "text": "Don't ride a bike with weak brakes. Bring it in on any open day. A mechanic checks brakes for free, within 1 hour."
+  },
+  {
+    "id": "rental-return",
+    "category": "RENTAL",
+    "title": "Bring back a rental bike",
+    "text": "Bring the bike back before 18:00. Each late hour costs $5. After 18:00, lock it at the stand behind the shop."
+  }
+]
